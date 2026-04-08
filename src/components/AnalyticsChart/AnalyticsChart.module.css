@@ -1,0 +1,37 @@
+.container {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.chartWrapper {
+  flex: 1;
+  width: 100%;
+  position: relative;
+}
+
+/* Make Recharts responsive inside grid */
+.chartWrapper :global(.recharts-responsive-container) {
+  min-height: 200px;
+}
